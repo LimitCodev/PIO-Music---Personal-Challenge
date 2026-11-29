@@ -11,9 +11,8 @@ escritorio. Es un reto personal para practicar arquitectura y prácticas de DevO
 ## Cómo estaba planteado
 
 - **Monorepo con Turborepo:** una app móvil (React Native), una app de escritorio (Electron) y paquetes compartidos.
-- **Clean Architecture:** la lógica del reproductor (biblioteca, listas, cola de reproducción) separada de la
-  interfaz y del acceso a los archivos de cada plataforma.
-- **Offline primero:** lee la música guardada en el dispositivo; no necesita cuenta ni internet.
+- **Clean Architecture:** la lógica del reproductor separada de la interfaz de cada plataforma.
+- **Offline:** funciona sin internet.
 
 Stack: TypeScript · React Native · Electron · Turborepo.
 
